@@ -40,5 +40,12 @@
   "experiments": {
     "reactCompiler": false,
     "typedRoutes": true
-  }
+  },
+  "extra": {
+    "router": {},
+    "eas": {
+      "projectId": "b101f6a8-2efd-4b66-a376-c55f1c0213a1"
+    }
+  },
+  "owner": "dannyhw"
 }
